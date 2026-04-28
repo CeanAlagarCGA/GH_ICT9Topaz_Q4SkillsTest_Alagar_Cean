@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>skills test</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    background: url('https://img.freepik.com/premium-photo/creative-innovative-ideas_1061150-142120.jpg?semt=ais_hybrid&w=740&q=80') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+}
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 60px;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #4da3ff;
+}
+
+
+.main {
+    margin-top: 80px;
+    padding: 20px;
+    width: 600px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+
+.card {
+    background: rgba(0,0,0,0.5);
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.title {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.teacher {
+    font-size: 13px;
+    color: #ccc;
+}
+</style>
+</head>
+
+<body>
+
+
+<div class="navbar">
+    <div class="logo">📘 Notes</div>
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Notebooks</a>
+        <a href="#">Tasks</a>
+        <a href="#">Logout</a>
+    </div>
+</div>
+
+
+<div class="main">
+    <h1>NOTEBOOKS</h1>
+    <p>Select a notebook</p>
+
+    <div class="grid">
+        <div class="card" data-notebook="Filipino">
+            <div class="title">Filipino</div>
+            <div class="teacher">Ms. Francisco</div>
+        </div>
+
+        <div class="card" data-notebook="English">
+            <div class="title">English</div>
+            <div class="teacher">Ms. Avila</div>
+        </div>
+
+        <div class="card" data-notebook="Math">
+            <div class="title">Math</div>
+            <div class="teacher">Mr. Verba</div>
+        </div>
+
+        <div class="card" data-notebook="Science">
+            <div class="title">Science</div>
+            <div class="teacher">Ms. Mendaro</div>
+        </div>
+
+        <div class="card" data-notebook="Social Studies">
+            <div class="title">Social Studies</div>
+            <div class="teacher">Mr. Reynoso</div>
+        </div>
+
+        <div class="card" data-notebook="Values Education">
+            <div class="title">Values Education</div>
+            <div class="teacher">Mr. Buntile</div>
+        </div>
+    </div>
+</div>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>
